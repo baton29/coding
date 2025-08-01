@@ -1,0 +1,83 @@
+body {
+  background-color: #070729;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: yellow;
+  margin-top: 20px;
+}
+
+.highlight {
+  color: #37ffcc;
+}
+
+.media-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 20px auto;
+}
+
+.poster {
+  border: 4px solid yellow;
+  width: 250px;
+  height: auto;
+}
+
+.youtube {
+  width: 480px;
+  height: 270px;
+  border: none;
+}
+
+table {
+  margin: 30px auto;
+  border-collapse: collapse;
+  width: 80%;
+  color: white;
+  font-size: 18px;
+}
+
+th, td {
+  border: 2px solid yellow;
+  padding: 10px;
+}
+
+.question {
+  margin-top: 20px;
+}
+
+form {
+  margin: 15px auto;
+}
+
+input[type="text"] {
+  width: 70%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 40px;
+  background-color: yellow;
+  color: black;
+  font-size: 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.windows {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #bbb;
+}
